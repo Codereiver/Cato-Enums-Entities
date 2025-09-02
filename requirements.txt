@@ -1,0 +1,6 @@
+# Optional dependency for .env file support
+# If you want to use .env files for credential management, install this:
+python-dotenv>=1.0.0
+
+# Note: The application will work without this dependency if you use
+# environment variables.
